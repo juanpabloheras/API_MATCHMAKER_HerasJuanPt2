@@ -1,0 +1,10 @@
+/Users/juanpheras/NetBeansProjects/API_MATCH_DATA/src/main/java/bo/API_MATCH_BO.java
+/Users/juanpheras/NetBeansProjects/API_MATCH_DATA/src/main/java/bo/IPerfilesBO.java
+/Users/juanpheras/NetBeansProjects/API_MATCH_DATA/src/main/java/bo/PerfilMapper.java
+/Users/juanpheras/NetBeansProjects/API_MATCH_DATA/src/main/java/bo/PerfilesBO.java
+/Users/juanpheras/NetBeansProjects/API_MATCH_DATA/src/main/java/com/api_match_persistencia/API_MATCH_Persistencia.java
+/Users/juanpheras/NetBeansProjects/API_MATCH_DATA/src/main/java/daos/IPerfilesDAO.java
+/Users/juanpheras/NetBeansProjects/API_MATCH_DATA/src/main/java/daos/ManejadorConexiones.java
+/Users/juanpheras/NetBeansProjects/API_MATCH_DATA/src/main/java/daos/PerfilesDAO.java
+/Users/juanpheras/NetBeansProjects/API_MATCH_DATA/src/main/java/dominio/Perfil.java
+/Users/juanpheras/NetBeansProjects/API_MATCH_DATA/src/main/java/dtos/ProfileDTO.java

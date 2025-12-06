@@ -1,0 +1,10 @@
+dtos/ProfileDTO.class
+bo/IPerfilesBO.class
+daos/ManejadorConexiones.class
+bo/PerfilesBO.class
+dominio/Perfil.class
+bo/API_MATCH_BO.class
+dominio/Perfil_.class
+daos/PerfilesDAO.class
+daos/IPerfilesDAO.class
+bo/PerfilMapper.class
